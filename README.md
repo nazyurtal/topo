@@ -1,11 +1,5 @@
 # topo
 
-Create and sculpt topographic shapes in your browser.
+Sculpt terrain and draw topographic contours in 2D or 3D.
 
-[Try topo](https://nazyurtal.github.io/topo/)
-
-- Explore 2D contours, 3D landscapes, and layered terrain.
-- Adjust layers, spacing, base depth, camera, lines, colors, and canvas size.
-- Sculpt terrain and export editable SVG or PNG.
-
-Open `index.html` in your browser to get started.
+[Open topo](https://nazyurtal.github.io/topo/) or launch `index.html` locally. Adjust the layers, spacing and camera, then export SVG or PNG.
